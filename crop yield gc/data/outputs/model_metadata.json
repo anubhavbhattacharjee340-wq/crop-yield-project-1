@@ -1,0 +1,20 @@
+{
+    "best_model": "Decision Tree",
+    "features": [
+        "crop",
+        "year",
+        "season",
+        "state",
+        "area",
+        "fertilizer",
+        "pesticide",
+        "avg_temp_c",
+        "total_rainfall_mm",
+        "avg_humidity_percent",
+        "N",
+        "P",
+        "K",
+        "pH"
+    ],
+    "target": "yield"
+}
